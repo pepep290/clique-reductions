@@ -1,0 +1,15 @@
+### python conjunto_independente.py instancias/ci_1.txt
+Conjunto independente máximo (tamanho 5): vértices 1 2 4 6 9
+Nós explorados no B&B: 1
+Tempo de execução: 0.000070 s
+
+### python conjunto_independente.py instancias/ci_2.txt
+Conjunto independente máximo (tamanho 7): vértices 3 4 5 11 14 25 43
+Nós explorados no B&B: 94
+Tempo de execução: 0.001359 s
+
+### python conjunto_independente.py instancias/ci_3.txt
+Conjunto independente máximo (tamanho 13): vértices 2 4 38 47 59 69 82 89 122 127 134 135 148
+Nós explorados no B&B: 12202
+Tempo de execução: 0.260105 s
+

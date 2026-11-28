@@ -1,0 +1,39 @@
+### python sat3.py instancias/sat3_1.txt
+Fórmula INSATISFAZÍVEL (não existe atribuição)
+Nós explorados no B&B: 4
+Tempo de execução: 0.000167 s
+
+### python sat3.py instancias/sat3_2.txt
+Fórmula SATISFAZÍVEL
+  x1 = F
+  x2 = F
+  x3 = F
+  x4 = F
+  x5 = V
+  x6 = V
+  x7 = V
+  x8 = F
+  x9 = F
+  x10 = F
+  x11 = V
+  x12 = V
+Nós explorados no B&B: 67
+Tempo de execução: 0.003046 s
+
+### python sat3.py instancias/sat3_3.txt
+Fórmula SATISFAZÍVEL
+  x1 = F
+  x2 = F
+  x3 = F
+  x4 = F
+  x5 = V
+  x6 = V
+  x7 = F
+  x8 = V
+  x9 = V
+  x10 = F
+  x11 = F
+  x12 = F
+Nós explorados no B&B: 61507
+Tempo de execução: 0.705979 s
+
